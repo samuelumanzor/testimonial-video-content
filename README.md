@@ -53,7 +53,7 @@ High-converting enrollment conversations often reference these videos directly.
 | 7 | Spanish | Assessment & YouTube |
 | 8 | Spanish | Assessment & YouTube |
 
-All videos include closed captions. All published to Brain Balance's YouTube channel.
+Most videos include closed captions. All published to Brain Balance's YouTube channel.
 
 ---
 
